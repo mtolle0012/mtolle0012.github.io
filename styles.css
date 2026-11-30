@@ -1,0 +1,210 @@
+ /*  
+Author: Matthew Tolle 
+File Name: styles.css
+Date: 11/25/2026
+*/
+
+body, header, nav, main, footer, img, h1, h3, ul, aside, figure, figcaption {
+    margin:0;
+    padding:0;
+    border:0;
+}
+
+* {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.leftnav {
+  height: 100%;
+  width: 250px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #757dc0;
+  overflow-x: hidden;
+  padding-top: 60px;
+  transform: translateX(-100%);
+  transition: transform 0.5s ease; 
+}
+
+.leftnav a{
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  display: block;
+}
+
+.leftnav a:hover{
+  background-color: #515787;
+}
+
+ul li{
+  list-style-type: none;
+  text-align: center;
+  font-size: large;
+}
+
+.leftnav.open {
+  transform: translateX(0);
+}
+
+.rightnav {
+  height: 100%;
+  width: 250px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: #757dc0;
+  overflow-x: hidden;
+  padding-top: 50px;
+  transform: translateX(100%);
+  transition: transform 0.5s ease;
+  text-align: center; 
+}
+
+.rightnav.open {
+  transform: translateX(0%);
+}
+
+.rightnav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  display: block;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 16px;
+}
+
+.leftbtn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 100;
+  font-size: 48px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000000;
+}   
+
+.rightbtn {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  z-index: 100;
+  font-size: 48px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000000;
+} 
+
+nav img {
+  width: 100%;
+  height: 50%;
+}
+
+nav p {
+  text-align: left;
+  font-size: 9px;
+}
+
+header h3 {
+  text-align: center;
+  margin-top: 5%;
+  font-size: 3em;
+}
+
+main p {
+  text-align: center;
+  font-size: 1em;
+  padding: 2px;
+}
+
+main #datacenterimg {
+  width: 100%;
+}
+
+.grid {
+  border: 5px solid black;
+  align-items: center;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+}
+
+figure img {
+  width: 75%;
+}
+
+.grid img:hover {
+  opacity: .5;
+}
+
+.grid figure:hover {
+  opacity: .5;
+}
+
+.featureditem a figure {
+  width: 50%;
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.featureditem figure:hover {
+  opacity: .5;
+}
+
+.map {
+  text-align: center;
+  border: 5px solid black;
+}
+
+iframe {
+  display: block;
+  margin: 0 auto;
+  width: 100%; /* Ensure a width is set for auto margins to work */
+}   
+
+main img {
+  width: 100%
+}
+
+audio {
+  display: block;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 750px), print {
+  .leftnav {
+    height: 100%;
+    width: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #757dc0;
+    overflow-x: hidden;
+    padding-top: 60px;
+    transform: translateX(-100%);
+    transition: transform 0.5s ease; 
+}
+
+  .rightnav {
+    height: 100%;
+    width: 100px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: #757dc0;
+    overflow-x: hidden;
+    padding-top: 50px;
+    transform: translateX(100%);
+    transition: transform 0.5s ease;
+    text-align: center; 
+}
+
+}
